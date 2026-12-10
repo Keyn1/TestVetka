@@ -35,4 +35,6 @@
     </synonym>
     <languageCode>ru</languageCode>
   </languages>
+  <commonModules>CommonModule.ДП_Общий</commonModules>
+  <commonModules>CommonModule.ДП_Телеграм</commonModules>
 </mdclass:Configuration>
